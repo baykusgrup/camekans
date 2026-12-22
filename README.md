@@ -4,6 +4,11 @@ CAMEKANS (`camekans.com`) WordPress sitesinin yedeğinden (cPanel yedeği + MySQ
 
 > Bu Medya Vitrininde Çok Şey Var
 
+## Canlı Site
+
+- **Vercel:** https://camekans.vercel.app
+- **GitHub:** https://github.com/baykusgrup/camekans (public)
+
 ## İçerik
 
 Yedekten eksiksiz aktarılanlar:
@@ -61,9 +66,10 @@ npm run build      # statik çıktı: out/
 CLI ile:
 
 ```bash
-npx vercel link --project camekans
-npx vercel deploy --prod
+npx vercel deploy --prod --yes --project camekans --scope subfyi
 ```
+
+Proje, Vercel'de **camekans** adıyla `subfyi` ekibi kapsamında yayınlanmıştır ve `https://camekans.vercel.app` adresine bağlıdır. Vercel Hobby planı GitHub organizasyonu repolarına otomatik Git bağlantısına izin vermediği için yayın Vercel CLI ile yapılmıştır; yeni sürüm için yukarıdaki komutu tekrar çalıştırabilir veya `vercel redeploy` kullanabilirsiniz.
 
 `vercel.json` içinde `/uploads/*` ve `/thumbs/*` için uzun süreli önbellek başlıkları tanımlıdır.
 
