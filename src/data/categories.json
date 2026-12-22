@@ -1,0 +1,44 @@
+[
+  {
+    "id": 94,
+    "slug": "yasam",
+    "name": "Yaşam",
+    "count": 27
+  },
+  {
+    "id": 78,
+    "slug": "saglik",
+    "name": "Sağlık",
+    "count": 23
+  },
+  {
+    "id": 12,
+    "slug": "nasil-yapilir",
+    "name": "Nasıl Yapılır",
+    "count": 15
+  },
+  {
+    "id": 17,
+    "slug": "ozel",
+    "name": "Özel",
+    "count": 14
+  },
+  {
+    "id": 2,
+    "slug": "cocuk",
+    "name": "Çocuk",
+    "count": 13
+  },
+  {
+    "id": 6,
+    "slug": "kadin",
+    "name": "Kadın",
+    "count": 13
+  },
+  {
+    "id": 208,
+    "slug": "koronavirus",
+    "name": "Koronavirüs",
+    "count": 13
+  }
+]

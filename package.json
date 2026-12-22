@@ -1,0 +1,27 @@
+{
+  "name": "camekans",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CAMEKANS - Bu Medya Vitrininde Çok Şey Var (Next.js static site)",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "typecheck": "tsc --noEmit",
+    "prepare-data": "node scripts/build-content.mjs",
+    "optimize-images": "node scripts/optimize-images.mjs",
+    "build:all": "npm run prepare-data && npm run optimize-images && npm run build"
+  },
+  "dependencies": {
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "cheerio": "^1.2.0",
+    "sharp": "^0.35.6",
+    "typescript": "^5.9.3"
+  }
+}
