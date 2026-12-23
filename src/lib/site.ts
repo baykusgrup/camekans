@@ -4,7 +4,7 @@ export const SITE = {
   tagline: 'Bu Medya Vitrininde Çok Şey Var',
   description:
     'CAMEKANS; sağlık, yaşam, kadın, çocuk, nasıl yapılır ve özel içeriklerden oluşan Türkçe yaşam ve bilgi blogu.',
-  url: (process.env.NEXT_PUBLIC_SITE_URL || 'https://camekans.vercel.app').replace(/\/+$/, ''),
+  url: (process.env.NEXT_PUBLIC_SITE_URL || 'https://camekans.sub.fyi').replace(/\/+$/, ''),
   adsenseClient: 'ca-pub-4745552056973920',
   logo: '/logo.png',
   author: 'SelmaK',

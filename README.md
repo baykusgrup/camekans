@@ -6,7 +6,8 @@ CAMEKANS (`camekans.com`) WordPress sitesinin yedeğinden (cPanel yedeği + MySQ
 
 ## Canlı Site
 
-- **Vercel:** https://camekans.vercel.app
+- **Vercel (özel alan adı):** https://camekans.sub.fyi
+- **Vercel varsayılan:** https://camekans.vercel.app
 - **GitHub:** https://github.com/baykusgrup/camekans (public)
 
 ## İçerik
@@ -60,7 +61,7 @@ npm run build      # statik çıktı: out/
 3. Framework: **Next.js** (otomatik algılanır)
 4. Build komutu: `npm run build`, çıktı: `out/` (otomatik)
 5. Ortam değişkenleri (opsiyonel):
-   - `NEXT_PUBLIC_SITE_URL`: Site URL'si (örn. `https://camekans.vercel.app` veya özel alan adı). Canonical/OG/sitemap/RSS adreslerini belirler. Değiştirirseniz yeniden deploy gerekir.
+   - `NEXT_PUBLIC_SITE_URL`: Site URL'si (varsayılan: `https://camekans.sub.fyi`). Canonical/OG/sitemap/RSS adreslerini belirler. Değiştirirseniz yeniden deploy gerekir.
    - `NEXT_PUBLIC_ADSENSE_SLOT_IN_ARTICLE`: Yazı sonu için AdSense slot ID'si.
 
 CLI ile:
@@ -69,7 +70,7 @@ CLI ile:
 npx vercel deploy --prod --yes --project camekans --scope subfyi
 ```
 
-Proje, Vercel'de **camekans** adıyla `subfyi` ekibi kapsamında yayınlanmıştır ve `https://camekans.vercel.app` adresine bağlıdır. Vercel Hobby planı GitHub organizasyonu repolarına otomatik Git bağlantısına izin vermediği için yayın Vercel CLI ile yapılmıştır; yeni sürüm için yukarıdaki komutu tekrar çalıştırabilir veya `vercel redeploy` kullanabilirsiniz.
+Proje, Vercel'de **camekans** adıyla `subfyi` ekibi kapsamında yayınlanmıştır. Özel alan adı **https://camekans.sub.fyi** Vercel projesine eklenmiş ve doğrulanmıştır; Cloudflare tarafında `*.sub.fyi` wildcard CNAME `cname.vercel-dns.com` adresine yönlendirilir ve `_vercel.sub.fyi` TXT doğrulaması yapılmıştır. Varsayılan Vercel adresi `https://camekans.vercel.app` de çalışmaya devam eder. Vercel Hobby planı GitHub organizasyonu repolarına otomatik Git bağlantısına izin vermediği için yayın Vercel CLI ile yapılmıştır; yeni sürüm için yukarıdaki komutu tekrar çalıştırabilir veya `vercel redeploy` kullanabilirsiniz.
 
 `vercel.json` içinde `/uploads/*` ve `/thumbs/*` için uzun süreli önbellek başlıkları tanımlıdır.
 

@@ -17,7 +17,7 @@ const WP_DATA_DIR = process.env.WP_DATA_DIR || path.resolve(SITE_DIR, '../_work/
 const WP_PUBLIC_DIR =
   process.env.WP_BACKUP_PUBLIC ||
   path.resolve(SITE_DIR, '../_extract/backup-8.30.2022_23-06-53_camekans/homedir/public_html');
-const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'https://camekans.vercel.app').replace(/\/+$/, '');
+const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'https://camekans.sub.fyi').replace(/\/+$/, '');
 const SITE_HOST = new URL(SITE_URL).hostname.replace(/^www\./, '');
 const INTERNAL_HOSTS = new Set(['camekans.com', SITE_HOST]);
 const SRC_DATA_DIR = path.join(SITE_DIR, 'src', 'data');
